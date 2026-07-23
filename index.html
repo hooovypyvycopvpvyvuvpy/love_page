@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>I Love You ❤️</title>
+
+<style>
+
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.container {
+    text-align: center;
+}
+
+
+h1 {
+    color: white;
+    font-size: 70px;
+    text-shadow: 0 0 25px #ff0066;
+    animation: pulse 1.5s infinite;
+}
+
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+
+.heart {
+
+    position: absolute;
+    bottom: -50px;
+    font-size: 35px;
+    animation: fly 5s linear infinite;
+
+}
+
+
+@keyframes fly {
+
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+
+    100% {
+        transform: translateY(-110vh) scale(1.8);
+        opacity: 0;
+    }
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+<h1>
+I love you ❤️
+</h1>
+
+</div>
+
+
+
+<script>
+
+
+setInterval(function(){
+
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = "❤️";
+
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+
+    heart.style.animationDuration =
+    (3 + Math.random() * 4) + "s";
+
+
+    document.body.appendChild(heart);
+
+
+
+    setTimeout(function(){
+
+        heart.remove();
+
+    },5000);
+
+
+
+},300);
+
+
+</script>
+
+
+</body>
+</html>
